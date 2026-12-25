@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://ansan.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:8e3b406d4aead3f4821d44f5f9dd38bc9301f1c13d658e80b82ada553279c6c4:eTPF54DGjhfRYhIYZmI2MQ==
